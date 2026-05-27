@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+
+# Node
+node_modules/
+web/dist/
+web/.lastmods.json
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CDK
+infra/cdk.out/
+infra/**/*.js
+infra/**/*.d.ts
+!infra/jest.config.js
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# UV
+.python-version
